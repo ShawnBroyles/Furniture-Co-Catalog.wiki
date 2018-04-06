@@ -20,8 +20,8 @@ To get this Visual Studio extension, in Visual Studio go to Tools > Extensions a
 ***
 ### Git version 2.16.1.4
 (No image)  
-I use Git for pushing commits to the repository from a Batch file.  
-Batch file contents:  
+I use Git for pushing commits to the repository.  
+I use the following in a Batch(.bat) file:  
 `cd C:\VB\Furniture Co. Catalog\` (folder containing the .git file folder for this repository)  
 `git push --set-upstream origin master`  
 `pause`
