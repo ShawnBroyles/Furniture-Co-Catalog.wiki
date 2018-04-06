@@ -16,3 +16,13 @@ To get this NuGet package, right-click on your project in the Solution Explorer 
 <img src="https://github.com/ShawnBroyles/Furniture-Co-Catalog/blob/wiki-images/GitHub-Extension-For-Visual-Studio.png" width="50%" height="50%" alt="GitHub Extension for Visual Studio">
 
 To get this Visual Studio extension, in Visual Studio go to Tools > Extensions and Updates... The Extensions and Updates window will popup. Click Online on the left, wait for it to retrieve information, click on the Search bar in the top right, type in GitHub, click on GitHub Extension for Visual Studio, and click Download.
+
+***
+### Git version 2.16.1.4
+(No image)  
+I use Git for pushing commits to the repository from a Batch file.  
+Batch file contents:  
+`cd C:\VB\Furniture Co. Catalog\` (folder containing the .git file folder for this repository)  
+`git push --set-upstream origin master`  
+`pause`
+
