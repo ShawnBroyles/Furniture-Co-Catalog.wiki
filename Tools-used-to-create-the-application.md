@@ -6,6 +6,10 @@ Developed using Windows 7 Home Premium SP1 (64-bit)
 ### Microsoft .NET Framework 4.7.02053
 (No image)  
 ***
+### Visual Basic Power Packs Controls 12.0.2.21005.1
+(No image)  
+The **PrintForm** control used in the application is from Visual Basic Power Packs Controls. [Click here](https://msdn.microsoft.com/en-us/library/cc488277.aspx "Visual Basic Power Packs Controls download link") ([or here](https://docs.microsoft.com/en-us/dotnet/visual-basic/developing-apps/windows-forms/power-packs-controls "Visual Basic Power Packs Controls download link")) to download the controls. After you download the controls, add the PrintForm control to the Toolbox in your Visual Studio.
+***
 ### System.Data.SQLite.Core NuGet Package version 1.0.108
 <img src="https://github.com/ShawnBroyles/Furniture-Co-Catalog/blob/wiki-images/SQLite-NuGet-Package.png" width="50%" height="50%" alt="SQLite NuGet Package">
 
