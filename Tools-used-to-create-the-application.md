@@ -14,7 +14,10 @@ The **PrintForm** control used in the application is from Visual Basic Power Pac
 <img src="https://github.com/ShawnBroyles/Furniture-Co-Catalog/blob/wiki-images/SQLite-NuGet-Package.png" width="50%" height="50%" alt="SQLite NuGet Package">
 
 To get this NuGet package, right-click on your project in the Solution Explorer and click on Manage NuGet Packages... Wait for packages to load under Browse, click on the Search bar in the top left, type in SQLite, click on System.Data.SQLite.Core, and click Install on the right.
-
+***
+### Atomineer Pro Documentation Trial 9.42.3.2590
+(No image)
+I used this Visual Studio extension for generating <summary>, <remarks>, <value>, <param>, and <returns> XML documentation tags.
 ***
 ### GitHub Extension for Visual Studio version 2.4.3.1737
 <img src="https://github.com/ShawnBroyles/Furniture-Co-Catalog/blob/wiki-images/GitHub-Extension-For-Visual-Studio.png" width="50%" height="50%" alt="GitHub Extension for Visual Studio">
